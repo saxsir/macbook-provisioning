@@ -60,6 +60,7 @@ brew "aws-sam-cli"
 brew "hashicorp/tap/terraform"
 brew "oauth2l"         # OAuth2 アクセストークン取得 CLI
 brew "lightdash/lightdash/lightdash" # Lightdash CLI
+brew "snowflake-cli"   # snow コマンド。公式 .pkg 版は自動で上がらないので brew で入れる
 cask "gcloud-cli"
 
 # コンテナ / VM
